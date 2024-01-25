@@ -1,6 +1,14 @@
 # Welcome to the sensibo-python-sdk wiki!
 
-Here you can find out how to install various files and set things in motion on reboot.
+Here you can find out how to install various files for a Debian based OS, including Ubuntu.
+
+This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk)
+
+### Install dependencies
+
+```
+apt install sudo python3-pymysql mariadb-server 
+```
 
 ### Installation of the config file
 
