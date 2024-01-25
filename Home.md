@@ -66,3 +66,14 @@ sudo chown root: /etc/systemd/system/sensibo_daemon.service
 sudo systemctl enable sensibo_daemon
 sudo systemctl start sensibo_daemon
 ```
+
+### Install the PHP files to display graphs
+
+```
+sudo rm /var/www/html/index.lighttpd.html
+sudo wget -O /var/www/html/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
+sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo nano /var/www/html/mariadb.php
+```
+
+You just need to enter the db password from above.
