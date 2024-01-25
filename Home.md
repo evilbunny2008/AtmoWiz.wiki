@@ -7,7 +7,7 @@ This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python
 ### Install dependencies
 
 ```
-apt install sudo python3-pymysql mariadb-server mariadb-client lighttpd php-cgi php-mysql phpmyadmin
+apt install sudo python3-pymysql mariadb-server mariadb-client lighttpd php-cgi php-mysql phpmyadmin python3-daemon python3-dateutil
 dpkg --configure -a
 lighty-enable-mod fastcgi-php
 ```
@@ -30,7 +30,10 @@ sudo mysql < schema.sql
 sudo wget -O /etc/sensibo.conf https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo.conf
 sudo chmod 600 /etc/sensibo.conf
 sudo chown root: /etc/sensibo.conf
+sudo nano /etc/sensibo.conf
 ```
+
+Make sure to update the database password and the API key from Sensibo.com
 
 ### Installation of the daemon
 
