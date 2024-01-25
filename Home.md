@@ -12,12 +12,14 @@ dpkg --configure -a
 lighty-enable-mod fastcgi-php
 ```
 
-### Adding a user to the system
+### Adding a user to the system, so the daemon doesn't run as root
 
 ```
-userdel sensibo
-useradd sensibo
-chsh sensibo -s /bin/false
+sudo userdel sensibo
+sudo useradd sensibo
+sudo chsh sensibo -s /bin/false
+sudo usermod -d /nonexistent sensibo
+sudo rm -rf /home/sensibo
 ```
 
 ### Configure MariaDB
