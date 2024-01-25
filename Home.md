@@ -16,10 +16,14 @@ lighty-enable-mod fastcgi-php
 
 ```
 sudo userdel sensibo
-sudo useradd sensibo
-sudo chsh sensibo -s /bin/false
-sudo usermod -d /nonexistent sensibo
-sudo rm -rf /home/sensibo
+sudo useradd --home-dir /nonexistent --shell /bin/false sensibo
+```
+
+You now need to get the userid and groupid
+
+```
+sudo id -u sensibo
+sudo id -g sensibo
 ```
 
 ### Configure MariaDB
