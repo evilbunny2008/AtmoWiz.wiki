@@ -7,7 +7,9 @@ This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python
 ### Install dependencies
 
 ```
-apt install sudo python3-pymysql mariadb-server mariadb-client lighttpd
+apt install sudo python3-pymysql mariadb-server mariadb-client lighttpd php-cgi php-mysql phpmyadmin
+dpkg --configure -a
+lighty-enable-mod fastcgi-php
 ```
 
 ### Configure MariaDB
