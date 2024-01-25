@@ -47,7 +47,7 @@ sudo chown root: /etc/sensibo.conf
 sudo nano /etc/sensibo.conf
 ```
 
-Make sure to update the database password and the API key from Sensibo.com
+Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match when the user account was created.
 
 ### Installation of the daemon
 
