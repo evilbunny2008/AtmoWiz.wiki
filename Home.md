@@ -15,7 +15,14 @@ lighty-enable-mod fastcgi-php
 ### Configure MariaDB
 
 ```
+sudo wget -O schema.sql https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/schema.sql
+sudo nano schema.sql
+```
+Change the password in the schema.sql file, you will need to save this for configuring later.
 
+```
+sudo mysql
+sudo mysql < schema.sql
 ```
 
 ### Installation of the config file
