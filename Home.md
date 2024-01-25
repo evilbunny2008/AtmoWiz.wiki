@@ -2,7 +2,7 @@
 
 Here you can find out how to install various files for a Debian based OS, including Ubuntu.
 
-This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk)
+This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk) but extends things to be even more useful.
 
 ### Install dependencies
 
@@ -24,5 +24,15 @@ sudo chown root: /etc/sensibo.conf
 sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.py
 sudo chmod 755 /usr/bin/sensibo_daemon.py
 sudo chown root: /usr/bin/sensibo_daemon.py
+```
+
+### Installation of SystemD unit file
+
+```
+sudo wget -O /etc/systemd/system/sensibo_daemon.service https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.service
+sudo chmod 644 /etc/systemd/system/sensibo_daemon.service
+sudo chown root: /etc/systemd/system/sensibo_daemon.service
+sudo systemctl enable sensibo_daemon
+sudo systemctl start sensibo_daemon
 ```
 
