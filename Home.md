@@ -21,7 +21,6 @@ sudo nano schema.sql
 Change the password in the schema.sql file, you will need to save this for configuring later.
 
 ```
-sudo mysql
 sudo mysql < schema.sql
 ```
 
