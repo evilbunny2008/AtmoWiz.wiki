@@ -12,6 +12,14 @@ dpkg --configure -a
 lighty-enable-mod fastcgi-php
 ```
 
+### Adding a user to the system
+
+```
+userdel sensibo
+useradd sensibo
+chsh sensibo -s /bin/false
+```
+
 ### Configure MariaDB
 
 ```
@@ -52,4 +60,3 @@ sudo chown root: /etc/systemd/system/sensibo_daemon.service
 sudo systemctl enable sensibo_daemon
 sudo systemctl start sensibo_daemon
 ```
-
