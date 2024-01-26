@@ -1,4 +1,4 @@
-# Welcome to the sensibo-python-sdk wiki!
+# Installation
 
 Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only tested on Debian 12.
 
