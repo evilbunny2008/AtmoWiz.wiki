@@ -1,6 +1,4 @@
-Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only tested on Debian 12.
-
-This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk) but extends things to be even more useful.
+Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only extensively tested on Debian 12.
 
 Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com-API-key) page and create a new API key.
 
