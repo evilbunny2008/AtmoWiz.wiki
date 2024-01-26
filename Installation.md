@@ -80,3 +80,14 @@ sudo nano /var/www/html/mariadb.php
 ```
 
 You just need to enter the db password from above.
+
+### Viewing the data
+
+Now you can go to the IP of the system and view your graphs. To get the IP you can run the following:
+
+```
+# ip ro
+default via 192.168.0.1 dev enp1s0 
+192.168.0.0/24 dev enp1s0 proto kernel scope link src 192.168.0.10 
+```
+As you can see above, the IP is after link src and is 192.168.0.10
