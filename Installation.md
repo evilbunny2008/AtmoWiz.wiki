@@ -9,12 +9,10 @@ Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com
 ### Install dependencies
 
 ```
-apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi \
-                 php-mysql phpmyadmin python3-daemon python3-dateutil
+apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi php-mysql python3-daemon python3-dateutil
 ```
 
 ```
-sudo dpkg --configure -a
 sudo lighty-enable-mod fastcgi-php
 ```
 
