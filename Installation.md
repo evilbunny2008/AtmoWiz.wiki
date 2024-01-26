@@ -8,8 +8,11 @@ Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com
 apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi php-mysql python3-daemon python3-dateutil
 ```
 
+Next we need to enable PHP
+
 ```
 sudo lighty-enable-mod fastcgi-php
+sudo service lighttpd force-reload
 ```
 
 ### Adding a user to the system, so the daemon doesn't run as root
