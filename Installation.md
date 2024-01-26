@@ -9,8 +9,11 @@ This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python
 ```
 apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi \
                  php-mysql phpmyadmin python3-daemon python3-dateutil
-dpkg --configure -a
-lighty-enable-mod fastcgi-php
+```
+
+```
+sudo dpkg --configure -a
+sudo lighty-enable-mod fastcgi-php
 ```
 
 ### Adding a user to the system, so the daemon doesn't run as root
