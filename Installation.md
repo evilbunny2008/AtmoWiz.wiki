@@ -83,7 +83,7 @@ You just need to enter the db password from above.
 
 ### Viewing the data
 
-Now you can go to the IP of the system and view your graphs. To get the IP you can run the following:
+Now you can go to the IP of the system and view your graphs. To get the IP you can run "ip ro", below is example output:
 
 ```
 # ip ro
