@@ -1,4 +1,4 @@
-Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only extensively tested on Debian 12.
+Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only extensively tested on [Debian 12.4](https://www.debian.org/CD/netinst/) and [Ubuntu 23.10](https://ubuntu.com/download/server).
 
 Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com-API-key) page and create a new API key.
 
