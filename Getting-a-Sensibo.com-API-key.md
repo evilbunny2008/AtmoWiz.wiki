@@ -13,3 +13,7 @@ After logging in, click on the hamburger menu icon, then go to "Create an API ke
 Type a name in the box at the bottom of the page, this can be anything you like, and you should issue a new key for each purpose, that way if a key is leaked you know which one to revoke. Then hit the "ADD API KEY" button. The screen will then refresh with the new API key, make not of the key, not the key name as this will be needed later during installation.
 
 ![Step 2](https://raw.githubusercontent.com/evilbunny2008/sensibo-python-sdk/master/step2.png)
+
+### From here
+
+Now you can go to the [Installation] page and start installing the software.
