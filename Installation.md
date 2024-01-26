@@ -1,0 +1,80 @@
+# Welcome to the sensibo-python-sdk wiki!
+
+Here you can find out how to install various files for a Debian based OS, including Ubuntu. I've only tested on Debian 12.
+
+This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk) but extends things to be even more useful.
+
+### Install dependencies
+
+```
+apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi \
+                 php-mysql phpmyadmin python3-daemon python3-dateutil
+dpkg --configure -a
+lighty-enable-mod fastcgi-php
+```
+
+### Adding a user to the system, so the daemon doesn't run as root
+
+```
+sudo userdel sensibo
+sudo useradd --home-dir /nonexistent --shell /bin/false sensibo
+```
+
+You now need to get the userid and groupid
+
+```
+sudo id -u sensibo
+sudo id -g sensibo
+```
+
+### Configure MariaDB
+
+```
+sudo wget -O schema.sql https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/schema.sql
+sudo nano schema.sql
+```
+Change the password in the schema.sql file, you will need to save this for configuring later. Once you have done this you can import the schema into MariaDB.
+
+```
+sudo mysql < schema.sql
+```
+
+### Installation of the config file
+
+```
+sudo wget -O /etc/sensibo.conf https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo.conf
+sudo chmod 600 /etc/sensibo.conf
+sudo chown root: /etc/sensibo.conf
+sudo nano /etc/sensibo.conf
+```
+
+Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match when the user account was created.
+
+### Installation of the daemon
+
+```
+sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.py
+sudo chmod 755 /usr/bin/sensibo_daemon.py
+sudo chown root: /usr/bin/sensibo_daemon.py
+```
+
+### Installation of SystemD unit file
+
+```
+sudo wget -O /etc/systemd/system/sensibo_daemon.service https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.service
+sudo chmod 644 /etc/systemd/system/sensibo_daemon.service
+sudo chown root: /etc/systemd/system/sensibo_daemon.service
+sudo systemctl enable sensibo_daemon
+sudo systemctl start sensibo_daemon
+```
+
+### Install the PHP files to display graphs
+
+```
+sudo rm /var/www/html/index.lighttpd.html
+sudo wget -O /var/www/html/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
+sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo nano /var/www/html/mariadb.php
+```
+
+You just need to enter the db password from above.
