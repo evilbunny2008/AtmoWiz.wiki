@@ -4,7 +4,7 @@ Here you can find out how to install various files for a Debian based OS, includ
 
 This is a fork of [Sensibo Python SDK](https://github.com/Sensibo/sensibo-python-sdk) but extends things to be even more useful.
 
-Before installing anything go to the [Sensibo.com API key](https://home.sensibo.com) page and create a new API key.
+Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com-API-key) page and create a new API key.
 
 ### Install dependencies
 
