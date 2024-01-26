@@ -1,4 +1,4 @@
-You need to guard your API keys with your life, as all info and interactions with Sensibo, such as giving them your home address can be extracted from their API. Start by going to logged in section of [Sensibo.com](https://home.sensibo.com)
+You need to guard your API keys with your life, as all info and interactions with Sensibo, such as giving them your home address can be extracted from their API. Start by going to the account section of [Sensibo.com](https://home.sensibo.com)
 
 ### Step One
 
