@@ -17,6 +17,8 @@ sudo apt autoremove
 ```
 
 ```
-sudo dpkg --purge php-common php8.2-cgi php8.2-cli php8.2-common php8.2-mysql php8.2-opcache php8.2-readline libmagic1 rsync 
+sudo dpkg --purge php-common php8.2-cgi php8.2-cli php8.2-common php8.2-mysql \
+                  php8.2-opcache php8.2-readline libmagic1 rsync 
 ```
 
+and now you should have a clean system
