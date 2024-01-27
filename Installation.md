@@ -80,7 +80,7 @@ sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-
 sudo nano /var/www/html/mariadb.php
 ```
 
-You just need to enter the db password from above.
+You just need to enter the db password from above and the API key if you want to control your AC from the webpage.
 
 ### Viewing the data
 
