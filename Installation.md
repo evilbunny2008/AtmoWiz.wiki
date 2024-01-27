@@ -32,8 +32,8 @@ sudo id -g sensibo
 ### Configure MariaDB
 
 ```
-sudo wget -O schema.sql https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/schema.sql
-sudo nano schema.sql
+wget -O schema.sql https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/schema.sql
+nano schema.sql
 ```
 Change the password in the schema.sql file, you will need to save this for configuring later. Once you have done this you can import the schema into MariaDB.
 
