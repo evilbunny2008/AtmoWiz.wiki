@@ -66,6 +66,7 @@ sudo chown root: /usr/bin/sensibo_daemon.py
 sudo wget -O /etc/systemd/system/sensibo_daemon.service https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.service
 sudo chmod 644 /etc/systemd/system/sensibo_daemon.service
 sudo chown root: /etc/systemd/system/sensibo_daemon.service
+sudo systemctl daemon-reload
 sudo systemctl enable sensibo_daemon
 sudo systemctl start sensibo_daemon
 ```
