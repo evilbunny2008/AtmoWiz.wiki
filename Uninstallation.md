@@ -29,6 +29,12 @@ sudo dpkg --purge php-common php8.2-cgi php8.2-cli php8.2-common php8.2-mysql ph
                   php8.2-readline libmagic1 rsync 
 ```
 
+### Remove the user account
+
+```
+sudo userdel -r sensibo
+```
+
 ### Your system should be clean now
 
 and now you should have a clean system
