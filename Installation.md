@@ -5,7 +5,8 @@ Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com
 ### Install dependencies
 
 ```
-sudo apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi php-mysql python3-daemon python3-dateutil nano
+sudo apt install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi \
+                 php-mysql python3-daemon python3-dateutil nano
 ```
 
 Next we need to enable PHP
@@ -77,6 +78,7 @@ sudo systemctl start sensibo_daemon
 sudo rm /var/www/html/index.lighttpd.html
 sudo wget -O /var/www/html/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
 sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo wget -O /var/www/html/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
 sudo nano /var/www/html/mariadb.php
 ```
 
