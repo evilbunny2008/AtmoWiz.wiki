@@ -5,7 +5,8 @@ To uninstall and clean things up you can do the following:
 ```
 sudo systemctl stop sensibo_daemon
 sudo rm /etc/sensibo.conf /etc/systemd/system/sensibo_daemon.service /var/www/html/index.php \
-        /var/www/html/mariadb.php /var/www/html/toggleAC.php /usr/bin/sensibo_daemon.py schema.sql
+        /var/www/html/mariadb.php /var/www/html/toggleAC.php /usr/bin/sensibo_daemon.py schema.sql \
+        /var/www/html/data.php
 sudo systemctl daemon-reload
 ```
 
@@ -14,7 +15,7 @@ sudo systemctl daemon-reload
 ```
 sudo apt purge mariadb-server mariadb-client mariadb-client-core libmariadb3 mariadb-common \
                mariadb-server-core python3-mysqldb lighttpd php-cgi php-mysql python3-daemon \
-               python3-dateutil nano
+               python3-dateutil nano php-curl
 ```
 
 ### Remove dependcies no longer needed
