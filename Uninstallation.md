@@ -3,6 +3,7 @@ To uninstall and clean things up you can do the following:
 ### Remove sensibo_daemon and associated files
 
 ```
+sudo systemctl stop sensibo_daemon
 sudo rm /etc/sensibo.conf /etc/systemd/system/sensibo_daemon.service /var/www/html/index.php \
         /var/www/html/mariadb.php /var/www/html/toggleAC.php /usr/bin/sensibo_daemon.py schema.sql
 sudo systemctl daemon-reload
