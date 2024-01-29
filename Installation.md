@@ -74,15 +74,15 @@ sudo systemctl start sensibo_daemon
 ### Install the PHP files to display graphs
 
 ```
-sudo rm /var/www/html/index.lighttpd.html
-sudo wget -O /var/www/html/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
-sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
-sudo wget -O /var/www/html/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/data.php
-sudo wget -O /var/www/html/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
-sudo wget -O /var/www/html/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
-sudo wget -O /var/www/html/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/img_avatar2.png
-sudo chmod 644 /var/www/html/*.{php,png}
-sudo nano /var/www/html/mariadb.php
+sudo mkdir /var/www/html/sensibo
+sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
+sudo wget -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/data.php
+sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
+sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
+sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/img_avatar2.png
+sudo chmod 644 /var/www/html/sensibo/*.{php,png}
+sudo nano /var/www/html/sensibo/mariadb.php
 ```
 
 You just need to enter the db password from above and the API key if you want to control your AC from the webpage, you should also change the admin and user passwords as well, otherwise people on the internet could turn your aircon on and off.
@@ -96,4 +96,4 @@ Now you can go to the IP of the system and view your graphs. To get the IP you c
 default via 192.168.0.1 dev enp1s0 
 192.168.0.0/24 dev enp1s0 proto kernel scope link src 192.168.0.10 
 ```
-As you can see above, the IP is after link src and is 192.168.0.10, simply put that IP into your browser and you should see graphs.
+As you can see above, the IP is after link src and now go to http://192.168.0.10/sensibo/, and you should see graphs.
