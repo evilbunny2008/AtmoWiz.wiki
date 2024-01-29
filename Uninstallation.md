@@ -14,7 +14,7 @@ sudo systemctl daemon-reload
 ```
 sudo apt purge mariadb-server mariadb-client mariadb-client-core libmariadb3 mariadb-common \
                mariadb-server-core python3-mysqldb lighttpd php-cgi php-mysql python3-daemon \
-               python3-dateutil nano php-curl
+               python3-dateutil nano
 ```
 
 ### Remove dependcies no longer needed
