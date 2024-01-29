@@ -4,7 +4,7 @@ To uninstall and clean things up you can do the following:
 
 ```
 sudo systemctl stop sensibo_daemon
-sudo rm -f /etc/sensibo.conf /etc/systemd/system/sensibo_daemon.service /var/www/html/*.php \
+sudo rm -f /etc/sensibo.conf /etc/systemd/system/sensibo_daemon.service /var/www/html/*.{php,png} \
            /usr/bin/sensibo_daemon.py schema.sql /tmp/sensibo.log
 sudo systemctl daemon-reload
 ```
