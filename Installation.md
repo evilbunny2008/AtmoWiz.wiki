@@ -19,7 +19,6 @@ sudo service lighttpd force-reload
 ### Adding a user to the system, so the daemon doesn't run as root
 
 ```
-sudo userdel sensibo
 sudo useradd --home-dir /nonexistent --shell /bin/false sensibo
 ```
 
