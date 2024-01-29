@@ -85,7 +85,7 @@ sudo chmod 644 /var/www/html/*.{php,png}
 sudo nano /var/www/html/mariadb.php
 ```
 
-You just need to enter the db password from above and the API key if you want to control your AC from the webpage.
+You just need to enter the db password from above and the API key if you want to control your AC from the webpage, you should also change the admin and user passwords as well, otherwise people on the internet could turn your aircon on and off.
 
 ### Viewing the data
 
