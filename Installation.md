@@ -80,7 +80,8 @@ sudo wget -O /var/www/html/mariadb.php https://github.com/evilbunny2008/sensibo-
 sudo wget -O /var/www/html/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/data.php
 sudo wget -O /var/www/html/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
 sudo wget -O /var/www/html/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
-sudo chmod 644 /var/www/html/*.php
+sudo wget -O /var/www/html/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/img_avatar2.png
+sudo chmod 644 /var/www/html/*.{php,png}
 sudo nano /var/www/html/mariadb.php
 ```
 
