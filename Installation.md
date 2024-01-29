@@ -76,7 +76,7 @@ sudo systemctl start sensibo_daemon
 ```
 sudo mkdir -p /var/www/html/sensibo
 sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
-sudo wget -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
 sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/data.php
 sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
 sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
