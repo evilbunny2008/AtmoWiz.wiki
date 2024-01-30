@@ -84,7 +84,8 @@ sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2
 sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/left.png
 sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/right.png
 sudo wget -O /var/www/html/sensibo/favicon.svg https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/favicon.svg
-sudo chmod 644 /var/www/html/sensibo/*.{php,png,svg}
+sudo wget -O /var/www/html/sensibo/canvasjs.min.js https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/canvasjs.min.js
+sudo chmod 644 /var/www/html/sensibo/*.{php,png,svg,js}
 sudo nano /var/www/html/sensibo/mariadb.php
 ```
 
