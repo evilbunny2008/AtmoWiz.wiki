@@ -80,6 +80,9 @@ sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sen
 sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
 sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
 sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
+sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/exit.png
+sudo wget -O /var/www/html/sensibo/on.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/on.png
+sudo wget -O /var/www/html/sensibo/off.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/off.png
 sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/img_avatar2.png
 sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/left.png
 sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/right.png
