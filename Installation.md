@@ -81,8 +81,8 @@ sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008
 sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
 sudo wget -O /var/www/html/sensibo/modes.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/modes.php
 sudo wget -O /var/www/html/sensibo/rate.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/rate.php
-sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-
-sample
+sudo wget -O /var/www/html/sensibo/getDefaultMode.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/getDefaultMode.php
+sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
 sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/exit.png
 sudo wget -O /var/www/html/sensibo/on.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/on.png
 sudo wget -O /var/www/html/sensibo/off.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/off.png
