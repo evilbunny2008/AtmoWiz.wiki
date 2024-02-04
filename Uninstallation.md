@@ -18,7 +18,7 @@ sudo apt purge mariadb-server mariadb-client mariadb-client-core libmariadb3 mar
                python3-dateutil nano python3-systemd
 ```
 
-### Remove dependcies no longer needed
+### Remove dependencies no longer needed
 
 ```
 sudo apt autoremove
