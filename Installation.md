@@ -55,7 +55,7 @@ Make sure to update the database password and the API key from Sensibo.com. You 
 ### Installation of the daemon
 
 ```
-sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.py
+sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/bin/sensibo_daemon.py
 sudo chmod 755 /usr/bin/sensibo_daemon.py
 sudo chown root: /usr/bin/sensibo_daemon.py
 ```
@@ -75,23 +75,23 @@ sudo systemctl start sensibo_daemon
 
 ```
 sudo mkdir -p /var/www/html/sensibo
-sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/index.php
-sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/data.php
-sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/toggleAC.php
-sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/graphs.php
-sudo wget -O /var/www/html/sensibo/modes.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/modes.php
-sudo wget -O /var/www/html/sensibo/rate.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/rate.php
-sudo wget -O /var/www/html/sensibo/getDefaultMode.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/getDefaultMode.php
-sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/mariadb.php-sample
-sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/exit.png
-sudo wget -O /var/www/html/sensibo/on.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/on.png
-sudo wget -O /var/www/html/sensibo/off.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/off.png
-sudo wget -O /var/www/html/sensibo/settings.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/settings.png
-sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/img_avatar2.png
-sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/left.png
-sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/right.png
-sudo wget -O /var/www/html/sensibo/favicon.svg https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/favicon.svg
-sudo wget -O /var/www/html/sensibo/canvasjs.min.js https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/canvasjs.min.js
+sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/index.php
+sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/data.php
+sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/toggleAC.php
+sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/graphs.php
+sudo wget -O /var/www/html/sensibo/modes.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/webmodes.php
+sudo wget -O /var/www/html/sensibo/rate.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/rate.php
+sudo wget -O /var/www/html/sensibo/getDefaultMode.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/getDefaultMode.php
+sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/mariadb.php-sample
+sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/exit.png
+sudo wget -O /var/www/html/sensibo/on.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/on.png
+sudo wget -O /var/www/html/sensibo/off.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/off.png
+sudo wget -O /var/www/html/sensibo/settings.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/settings.png
+sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/img_avatar2.png
+sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/left.png
+sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/right.png
+sudo wget -O /var/www/html/sensibo/favicon.svg https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/favicon.svg
+sudo wget -O /var/www/html/sensibo/canvasjs.min.js https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/canvasjs.min.js
 sudo chmod 644 /var/www/html/sensibo/*.{php,png,svg,js}
 sudo nano /var/www/html/sensibo/mariadb.php
 ```
