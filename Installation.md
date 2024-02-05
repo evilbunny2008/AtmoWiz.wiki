@@ -80,7 +80,6 @@ sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sen
 sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/toggleAC.php
 sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/graphs.php
 sudo wget -O /var/www/html/sensibo/modes.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/webmodes.php
-sudo wget -O /var/www/html/sensibo/rate.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/rate.php
 sudo wget -O /var/www/html/sensibo/getDefaultMode.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/getDefaultMode.php
 sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/mariadb.php-sample
 sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/exit.png
