@@ -92,6 +92,7 @@ sudo wget -O /var/www/html/sensibo/settings.png https://github.com/evilbunny2008
 sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/img_avatar2.png
 sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/left.png
 sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/right.png
+sudo wget -O /var/www/html/sensibo/wand.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/wand.png
 sudo wget -O /var/www/html/sensibo/favicon.svg https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/favicon.svg
 sudo wget -O /var/www/html/sensibo/canvasjs.min.js https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/canvasjs.min.js
 sudo chmod 644 /var/www/html/sensibo/*.{php,png,svg,js}
