@@ -9,3 +9,5 @@ Finally you can check the journal logs since last boot for the sensibo_daemon.py
 ```
 journalctl -b -u sensibo_daemon
 ```
+
+If all else fails you can always try rebooting
