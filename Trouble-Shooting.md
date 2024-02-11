@@ -5,7 +5,7 @@ Next you can check for PHP errors by doing the following:
 tail -f /var/log/lighttpd/error.log
 ```
 
-Finally you can check the journal logs since last boot by doing the following:
+Finally you can check the journal logs since last boot for the sensibo_daemon.py by doing the following:
 ```
 journalctl -b -u sensibo_daemon
 ```
