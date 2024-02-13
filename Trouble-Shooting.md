@@ -1,8 +1,8 @@
-If you come across a bug or display issue there is a number of things you can try to find out.
+If you come across a bug or display issue there is a number of things you can try to debug them.
 
 ### Browser Errors
 
-Firstly hit F12 in the browser and then click on the console tab and check for error messages.
+If the graphs aren't displaying, or not displaying properly you should hit F12 in the browser and then click on the console tab and check for log and error messages.
 
 ### PHP Errors
 
