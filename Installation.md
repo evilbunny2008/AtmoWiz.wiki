@@ -97,6 +97,8 @@ sudo systemctl start sensibo_daemon
 
 ### Install the PHP files to display graphs
 
+Only do these steps if you aren't using the git install method.
+
 ```
 sudo mkdir -p /var/www/html/sensibo
 sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/index.php
