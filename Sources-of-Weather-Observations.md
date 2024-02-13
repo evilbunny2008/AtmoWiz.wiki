@@ -10,7 +10,7 @@ If you want weather info from [WeatherAPI.com](https://WeatherAPI.com), you can 
 
 ### uRadMonitor
 
-uRadMonitor
+[uRadMonitor](https://uradmonitor.com) sells air quality and other health related monitoring devices, they also provide and API which can be used to grab the Air Quality Index which is then displayed on the graphs page.
 
 ### Bureau of Meteorology Australia
 ### MetService.com
