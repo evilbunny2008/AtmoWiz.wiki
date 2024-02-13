@@ -22,6 +22,8 @@ If you want to keep watching for fresh info in journald you can do the following
 journalctl -f -u sensibo_daemon
 ```
 
+For further reading on journald and the journalctl commands check out [this article on it](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs#basic-log-viewing).
+
 ### Last Resort
 
 If all else fails you can always try rebooting
