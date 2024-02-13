@@ -10,7 +10,7 @@ If you want weather info from [WeatherAPI.com](https://WeatherAPI.com), you can 
 
 ### uRadMonitor
 
-[uRadMonitor](https://uradmonitor.com) sells air quality and other health related monitoring devices, they also provide and API which can be used to grab the Air Quality Index which is then displayed on the graphs page.
+[uRadMonitor](https://uradmonitor.com) sells air quality and other health related monitoring devices, they also provide and API which can be used to grab the Air Quality Index which is then displayed on the graphs page. By hosting your own weather station and it's output along with a uRadMonitor device you get ultra close readings, instead of being km away from the nearest official weather station
 
 ### Bureau of Meteorology -- Australia
 ### MetService.com -- New Zealand
