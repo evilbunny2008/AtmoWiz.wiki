@@ -20,4 +20,6 @@ The [Bureau of Meteorology](http://www.bom.gov.au) operates a network of 100s of
 
 [MetService](https://www.metservice.com) [operates a network](https://www.metservice.com/towns-cities) of automated weather stations across New Zealand, you can easily get data from these stations simply by adding the name of the town or city to your sensibo.conf file. For example, to get observations for Christ Church, you simply put christchurch in your config file.
 
-### OpenWeatherMap.org
+### OpenWeatherMap
+
+[OpenWeatherMap](https://openweathermap.org) is another source of global weather observations, and again it's simply a matter of signing up for free and then pasting the API key into the sensibo.conf file.
