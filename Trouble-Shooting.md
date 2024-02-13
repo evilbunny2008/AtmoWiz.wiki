@@ -22,7 +22,7 @@ If you want to keep watching for fresh info in journald you can do the following
 journalctl -f -u sensibo_daemon
 ```
 
-For further reading on journald and the journalctl commands check out [this article on it](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs#basic-log-viewing).
+For further reading on journald and the journalctl commands check out [this article on it](https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs#basic-log-viewing) or [this write-up](https://github.com/weewx/weewx/wiki/view-logs#journalctl) by the folks at [weeWX](https://weewx.com)
 
 ### Last Resort
 
