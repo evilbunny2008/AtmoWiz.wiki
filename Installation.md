@@ -72,7 +72,7 @@ chmod 711 /root
 git clone https://github.com/evilbunny2008/sensibo-python-sdk.git
 ln -s /root/sensibo-python-sdk/bin/sensibo_daemon.py /usr/bin/sensibo_daemon.py
 ln -s /root/sensibo-python-sdk/web /var/www/html/sensibo
-cp /root/sensibo-python-sdk/web/mariadb.php-sample /root/sensibo-python-sdk/web/mariadb.php
+cp -i /root/sensibo-python-sdk/web/mariadb.php-sample /root/sensibo-python-sdk/web/mariadb.php
 nano /root/sensibo-python-sdk/web/mariadb.php
 exit
 ```
