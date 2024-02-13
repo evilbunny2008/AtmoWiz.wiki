@@ -14,7 +14,10 @@ If you want weather info from [WeatherAPI.com](https://WeatherAPI.com), you can 
 
 ### Bureau of Meteorology -- Australia
 
-The [Bureau of Meteorology](http://bom.gov.au) operates a network of automated weather stations across Australia, you can tap into this data by going to [this page](http://www.bom.gov.au/nsw/observations/nswall.shtml) and selecting a weather site. The scroll down the page to the bottom and you will find a JSON link, simple paste that URL in the sensibo.conf file to get weather reports.
+The [Bureau of Meteorology](http://www.bom.gov.au) operates a network of 100s of automated weather stations across Australia, you can tap into this data by going to [this page](http://www.bom.gov.au/nsw/observations/nswall.shtml) and selecting a weather site. The scroll down the page to the bottom and you will find a JSON link, simple paste that URL in the sensibo.conf file to get weather reports.
 
-### MetService.com -- New Zealand
+### MetService -- New Zealand
+
+[MetService](https://www.metservice.com) [operates a network](https://www.metservice.com/towns-cities) of automated weather stations across New Zealand, you can easily get data from these stations simply by adding the name of the town or city to your sensibo.conf file. For example, to get observations for Christ Church, you simply put christchurch in your config file.
+
 ### OpenWeatherMap.org
