@@ -3,3 +3,5 @@ From here you can find out how to get an API key, and how to download and instal
 Step 1, [Getting an API key](Getting-a-Sensibo.com-API-key)
 
 Step 2, [Downloading and installing software](Installation)
+
+Step 3, [Utilise Weather Observations](Sources-of-Weather-Observations)
