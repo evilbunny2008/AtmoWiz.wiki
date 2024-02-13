@@ -9,5 +9,9 @@ Finally you can check the journal logs since last boot for the sensibo_daemon.py
 ```
 journalctl -b -u sensibo_daemon
 ```
+If you want to keep watching for fresh info in journald you can do the following:
+```
+journalctl -f -u sensibo_daemon
+```
 
 If all else fails you can always try rebooting
