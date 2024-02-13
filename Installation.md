@@ -51,14 +51,37 @@ sudo chown root: /etc/sensibo.conf
 sudo nano /etc/sensibo.conf
 ```
 
-Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match when the user account was created.
+Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match the user account created.
 
 ### Installation of the daemon
+
+#### Install by Downloading Manually
 
 ```
 sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/bin/sensibo_daemon.py
 sudo chmod 755 /usr/bin/sensibo_daemon.py
 sudo chown root: /usr/bin/sensibo_daemon.py
+```
+
+#### Install by doing a git clone
+
+```
+sudo su -
+cd /root
+chmod 711 /root
+git clone https://github.com/evilbunny2008/sensibo-python-sdk.git
+ln -s /root/sensibo-python-sdk/bin/sensibo_daemon.py /usr/bin/sensibo_daemon.py
+ln -s /root/sensibo-python-sdk/web /var/www/html/sensibo
+exit
+```
+
+Then to keep updated you simply do the following:
+```
+sudo su -
+cd /root/sensibo-python-sdk
+git pull
+systemctl restart sensibo_daemon
+exit
 ```
 
 ### Installation of SystemD unit file
