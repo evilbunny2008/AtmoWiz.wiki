@@ -53,9 +53,8 @@ sudo nano /etc/sensibo.conf
 
 Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match the user account created.
 
-### Installation of the daemon
-
-#### Install by Downloading Manually
+### Install by Downloading Manually
+#### Installation of the daemon
 
 ```
 sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/bin/sensibo_daemon.py
@@ -63,41 +62,7 @@ sudo chmod 755 /usr/bin/sensibo_daemon.py
 sudo chown root: /usr/bin/sensibo_daemon.py
 ```
 
-#### Install by doing a git clone
-
-```
-sudo su -
-cd /root
-chmod 711 /root
-git clone https://github.com/evilbunny2008/sensibo-python-sdk.git
-ln -s /root/sensibo-python-sdk/bin/sensibo_daemon.py /usr/bin/sensibo_daemon.py
-ln -s /root/sensibo-python-sdk/web /var/www/html/sensibo
-cp -i /root/sensibo-python-sdk/web/mariadb.php-sample /root/sensibo-python-sdk/web/mariadb.php
-nano /root/sensibo-python-sdk/web/mariadb.php
-exit
-```
-
-Then to keep updated you simply do the following:
-```
-sudo su -
-cd /root/sensibo-python-sdk
-git pull
-systemctl restart sensibo_daemon
-exit
-```
-
-### Installation of SystemD unit file
-
-```
-sudo wget -O /etc/systemd/system/sensibo_daemon.service https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.service
-sudo chmod 644 /etc/systemd/system/sensibo_daemon.service
-sudo chown root: /etc/systemd/system/sensibo_daemon.service
-sudo systemctl daemon-reload
-sudo systemctl enable sensibo_daemon
-sudo systemctl start sensibo_daemon
-```
-
-### Install the PHP files to display graphs
+#### Install the PHP files to display graphs
 
 **Only do these steps if you aren't using the git install method.**
 
@@ -128,6 +93,42 @@ sudo nano /var/www/html/sensibo/mariadb.php
 ```
 
 You just need to enter the db password from above and the API key if you want to control your AC from the webpage, you should also change the admin and user passwords as well, otherwise people on the internet could turn your aircon on and off.
+
+### Install by doing a git clone
+
+```
+sudo su -
+cd /root
+chmod 711 /root
+git clone https://github.com/evilbunny2008/sensibo-python-sdk.git
+ln -s /root/sensibo-python-sdk/bin/sensibo_daemon.py /usr/bin/sensibo_daemon.py
+ln -s /root/sensibo-python-sdk/web /var/www/html/sensibo
+cp -i /root/sensibo-python-sdk/web/mariadb.php-sample /root/sensibo-python-sdk/web/mariadb.php
+nano /root/sensibo-python-sdk/web/mariadb.php
+exit
+```
+
+You just need to enter the db password from above and the API key if you want to control your AC from the webpage, you should also change the admin and user passwords as well, otherwise people on the internet could turn your aircon on and off.
+
+Then to keep updated you simply do the following:
+```
+sudo su -
+cd /root/sensibo-python-sdk
+git pull
+systemctl restart sensibo_daemon
+exit
+```
+
+### Installation of SystemD unit file
+
+```
+sudo wget -O /etc/systemd/system/sensibo_daemon.service https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/sensibo_daemon.service
+sudo chmod 644 /etc/systemd/system/sensibo_daemon.service
+sudo chown root: /etc/systemd/system/sensibo_daemon.service
+sudo systemctl daemon-reload
+sudo systemctl enable sensibo_daemon
+sudo systemctl start sensibo_daemon
+```
 
 ### Viewing the data
 
