@@ -1,0 +1,15 @@
+Below is an example cost setting for a medium sized split system inverter. You can go [here](https://www.currentforce.com.au/compare-air-conditioners/) or [here](https://airconwa.com.au/air-conditioning-cost-to-run/) to get settings, for or close to your system.
+
+[cost]<br/>
+; EER and COP are efficiency values and you may be able to find out the values for your unit at the above websites<br/>
+EER=3.0<br/>
+COP=3.0<br/>
+<br/>
+; The rated output capacity of your aircon in kilowatts, it's usually different for heating and cooling<br/>
+cool=5.0<br/>
+heat=5.0<br/>
+<br/>
+; Price per kwHr for peak, shoulder and offpeak, set all 3 to the same value if you pay a flat rate for power<br/>
+peak=0.50<br/>
+shoulder=0.50<br/>
+offpeak=0.50<br/>
