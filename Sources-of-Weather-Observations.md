@@ -1,11 +1,17 @@
 There is a number of options coded into sensibo_daemon.py to display near by weather observations, including an option if you self host a personal weather station.
 
-### WeatherAPI.com
+### WeatherAPI
 
-
+If you want weather info from [WeatherAPI.com](https://WeatherAPI.com), you can sign up for free, then simply paste the API key into sensibo.conf and sensibo_daemon.py will grab your latitude and longitude from the Sensibo API and then it will pull local observations for your area.
 
 ### WeeWX and Inigo Plugin
-### uRadMonitor.com
+
+[weeWX](https://weewx.com) allows you to operate a vast array of personal weather stations and then either host the output yourself, or upload to 3rd parties. The [Inigo Plugin](https://github.com/evilbunny2008/weeWXWeatherApp/wiki#installing-the-inigo-data-extension) allows you to export data that can then be read by sensibo_daemon.py and displayed on the graphs page.
+
+### uRadMonitor
+
+uRadMonitor
+
 ### Bureau of Meteorology Australia
 ### MetService.com
 ### OpenWeatherMap.org
