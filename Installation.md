@@ -7,7 +7,7 @@ Before installing anything go to the [Sensibo.com API key](Getting-a-Sensibo.com
 ```
 sudo apt -y install sudo python3-mysqldb mariadb-server mariadb-client lighttpd php-cgi \
                     php-mysql python3-daemon python3-dateutil nano python3-systemd \
-                    php-redis redis-server
+                    php-redis redis-server git
 ```
 
 Next we need to enable PHP
