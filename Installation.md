@@ -53,47 +53,6 @@ sudo nano /etc/sensibo.conf
 
 Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match the user account created.
 
-### Install by Downloading Manually
-#### Installation of the daemon
-
-```
-sudo wget -O /usr/bin/sensibo_daemon.py https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/bin/sensibo_daemon.py
-sudo chmod 755 /usr/bin/sensibo_daemon.py
-sudo chown root: /usr/bin/sensibo_daemon.py
-```
-
-#### Install the PHP files to display graphs
-
-**Only do these steps if you aren't using the git install method.**
-
-```
-sudo mkdir -p /var/www/html/sensibo
-sudo wget -O /var/www/html/sensibo/index.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/index.php
-sudo wget -O /var/www/html/sensibo/data.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/data.php
-sudo wget -O /var/www/html/sensibo/toggleAC.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/toggleAC.php
-sudo wget -O /var/www/html/sensibo/graphs.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/graphs.php
-sudo wget -O /var/www/html/sensibo/modes.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/modes.php
-sudo wget -O /var/www/html/sensibo/getDefaultMode.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/getDefaultMode.php
-```
-
-```
-sudo wget --no-clobber -O /var/www/html/sensibo/mariadb.php https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/mariadb.php-sample
-sudo wget -O /var/www/html/sensibo/exit.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/exit.png
-sudo wget -O /var/www/html/sensibo/on.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/on.png
-sudo wget -O /var/www/html/sensibo/off.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/off.png
-sudo wget -O /var/www/html/sensibo/settings.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/settings.png
-sudo wget -O /var/www/html/sensibo/img_avatar2.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/img_avatar2.png
-sudo wget -O /var/www/html/sensibo/left.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/left.png
-sudo wget -O /var/www/html/sensibo/right.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/right.png
-sudo wget -O /var/www/html/sensibo/wand.png https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/wand.png
-sudo wget -O /var/www/html/sensibo/favicon.svg https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/favicon.svg
-sudo wget -O /var/www/html/sensibo/canvasjs.min.js https://github.com/evilbunny2008/sensibo-python-sdk/raw/master/web/canvasjs.min.js
-sudo chmod 644 /var/www/html/sensibo/*.{php,png,svg,js}
-sudo nano /var/www/html/sensibo/mariadb.php
-```
-
-You just need to enter the db password from above and the API key if you want to control your AC from the webpage, you should also change the admin and user passwords as well, otherwise people on the internet could turn your aircon on and off.
-
 ### Install by doing a git clone
 
 ```
