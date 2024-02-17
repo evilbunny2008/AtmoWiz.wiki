@@ -24,6 +24,10 @@ The [Bureau of Meteorology](http://www.bom.gov.au) operates a network of 100s of
 
 [OpenWeatherMap](https://openweathermap.org) is another source of global weather observations, and again it's simply a matter of signing up for free and then pasting the API key into the sensibo.conf file.
 
+### Open-Meteo
+
+[Open-Meteo](https://Open-Meteo.org) is a free source of global weather observations, however unlike other free options, Open-Meteo doesn't require you to sign up, so it's set as the default observation option.
+
 ### Missing Weather Observation Site
 
 Are we missing any sources of observations? [File a feature request](https://github.com/evilbunny2008/sensibo-python-sdk/issues/new?assignees=evilbunny2008&labels=Observation&projects=&template=feature_request.md&title=Missing%20Observation%20Source) and we'll add it right away.
