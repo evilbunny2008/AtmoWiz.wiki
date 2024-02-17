@@ -33,9 +33,10 @@ metLocation=<br/>
 OWMapikey=<br/>
 <br/>
 ; Open-Meteo.org provides free observations without needing to sign up. Forecasts are based on the longitude and latitude returned from the Sensibo API<br/>
-doOpenMeteo=True
-
+doOpenMeteo=True<br/>
+<br/>
 ### [mariadb]<br/>
+; Set the below to match the details you used to setup the database<br/>
 hostname=localhost<br/>
 database=sensibo<br/>
 username=sensibo<br/>
