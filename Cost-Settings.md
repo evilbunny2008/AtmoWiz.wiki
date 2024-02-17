@@ -1,11 +1,14 @@
 Below is an example cost setting for a medium sized split system inverter. You can go [here](https://www.currentforce.com.au/compare-air-conditioners/) or [here](https://airconwa.com.au/air-conditioning-cost-to-run/) to get settings, for or close to your system.
 
 [cost]<br/>
-; EER and COP are efficiency values and you may be able to find out the values for your unit at the above websites<br/>
+; EER and COP are efficiency values and you may be able to find out the values for your unit at the above websites.
+; For example, a rated cooling capacity of 5kW with an EER of 3.0 an aircon will use about 1.6kW of power. Same with COP.<br/>
 EER=3.0<br/>
 COP=3.0<br/>
 <br/>
-; The rated output capacity of your aircon in kilowatts, it's usually different for heating and cooling<br/>
+; The rated output capacity of your aircon in kilowatts, it's usually different for heating and cooling.
+; fankw is the average wattage, in kW, to run the fan
+; offkw is the amount of power consumed, in kW, while off or on standby.<br/>
 cool=5.0<br/>
 heat=5.0<br/>
 fankw=0.050<br/>
