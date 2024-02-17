@@ -17,6 +17,8 @@ fankw=0.050<br/>
 offkw=0.012<br/>
 <br/>
 ; Price per kwHr for peak, shoulder and offpeak, set all 3 to the same value if you pay a flat rate for power<br/>
-peak=0.50<br/>
-shoulder=0.50<br/>
-offpeak=0.50<br/>
+; The below example means you would pay 40c per kWhr during peak time, 30c per kWhr during shoulder periods,<br/>
+; and 20c per kWhr during off peak times.
+peak=0.40<br/>
+shoulder=0.30<br/>
+offpeak=0.20<br/>
