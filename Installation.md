@@ -51,7 +51,7 @@ sudo chown root: /etc/sensibo.conf
 sudo nano /etc/sensibo.conf
 ```
 
-Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match the user account created.
+Make sure to update the database password and the API key from Sensibo.com. You will most likely need to change the userid and groupid to match the user account created. Full details about sensibo.conf can be viewed on this [wiki](https://github.com/evilbunny2008/sensibo-python-sdk/wiki/sensibo.conf).
 
 ### Install by doing a git clone
 
