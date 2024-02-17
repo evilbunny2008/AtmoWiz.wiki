@@ -8,6 +8,8 @@ COP=3.0<br/>
 ; The rated output capacity of your aircon in kilowatts, it's usually different for heating and cooling<br/>
 cool=5.0<br/>
 heat=5.0<br/>
+fankw=0.050<br/>
+offkw=0.012<br/>
 <br/>
 ; Price per kwHr for peak, shoulder and offpeak, set all 3 to the same value if you pay a flat rate for power<br/>
 peak=0.50<br/>
