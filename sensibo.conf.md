@@ -12,6 +12,7 @@ days=1<br/>
 ; | For full details about this section hit up the [wiki](https://github.com/evilbunny2008/sensibo-python-sdk/wiki/Sources-of-Weather-Observations) |<br/>
 ; -------------------------------------------------------------------------<br/>
 ; If you want weather info from https://WeatherAPI.com, you can sign up for free, then simply paste the APIkey below.<br/>
+; Forecasts are based on the longitude and latitude returned from the Sensibo API.<br/>
 weatherapikey=<br/>
 <br/>
 ; If you run your own weather server and use weeWX software and the Inigo plugin you can set the URL below.<br/>
