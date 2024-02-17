@@ -1,5 +1,18 @@
 If you come across a bug or display issue there is a number of things you can try to debug them.
 
+### Incorrect date(s) and/or time(s) being displayed
+
+I noticed when installing [Ubuntu Server 23.10](https://ubuntu.com/download/server), the timezone isn't being set and instead you get UTC dates and times. You can fix that on recent [Debian](https://www.debian.org) based systems by running the following commands and following on screen prompts:
+
+```
+dpkg-reconfigure tzdata
+```
+
+On other systems, and older Debian based systems you need to run:
+```
+tzconfig
+```
+
 ### Browser Errors
 
 If the graphs aren't displaying, or not displaying properly you should hit F12 in the browser and then click on the console tab and check for log and error messages.
