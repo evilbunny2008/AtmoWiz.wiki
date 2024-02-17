@@ -63,10 +63,11 @@ EER=3.3<br/>
 COP=3.2<br/>
 <br/>
 ; The rated output capacity of your aircon in kilowatts, it's usually different for heating and cooling.<br/>
-; fankw is the average wattage, in kW, to run the fan.<br/>
-; offkw is the amount of power consumed, in kW, while off or on standby.<br/>
 cool=5.0<br/>
 heat=5.5<br/>
+<br/>
+; fankw is the average wattage, in kW, to run the fan, in the below example it's 50 watts.<br/>
+; offkw is the amount of power consumed, in kW, while off or on standby, the below example is for 12 watts.<br/>
 fankw=0.050<br/>
 offkw=0.012<br/>
 <br/>
