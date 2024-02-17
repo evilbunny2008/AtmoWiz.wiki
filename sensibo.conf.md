@@ -2,15 +2,15 @@
 ; This is the api key from [Sensibo](https://www.sensibo.com)<br/>
 apikey=&lt;apikey from sensibo.com&gt;<br/>
 <br/>
-; If you have a plus account you can import more than 1 day of data, this will be processed and imported during startup, the more days<br/>
-; you choose to import the longer it will take to download and process, and if enough days are downloaded may exceed the amount of<br/>
-; available ram in the system. To speed up start-up of sensibo_daemon.py set it's suggestted that you set this to 1.<br/>
+; If you have a plus account you can import more than 1 day of data, this will be processed and imported during<br/>
+; startup, the more days you choose to import the longer it will take to download and process, and if enough days<br/>
+; are downloaded may exceed the amount of available ram in the system. To speed up start-up of sensibo_daemon.py<br/>
+; set it's suggestted that you set this to 1.<br/>
 days=1<br/>
 
 ; -------------------------------------------------------------------------<br/>
 ; | For full details about this section hit up the [wiki](https://github.com/evilbunny2008/sensibo-python-sdk/wiki/Sources-of-Weather-Observations) |<br/>
 ; -------------------------------------------------------------------------<br/>
-<br/>
 ; If you want weather info from https://WeatherAPI.com, you can sign up for free, then simply paste the APIkey below.<br/>
 weatherapikey=<br/>
 <br/>
@@ -29,24 +29,27 @@ bomURL=<br/>
 ; MetService.com observations, eg Christ Church is written as christchurch<br/>
 metLocation=<br/>
 <br/>
-; OpenWeatherMap.org observation API key
-OWMapikey=
+; OpenWeatherMap.org observation API key. Forecast will be generated based on the longitude and latitude returned from the Sensibo API<br/>
+OWMapikey=<br/>
+<br/>
+; Open-Meteo.org provides free observations without needing to sign up. Forecasts are based on the longitude and latitude returned from the Sensibo API<br/>
+doOpenMeteo=True
 
-[mariadb]
-hostname=localhost
-database=sensibo
-username=sensibo
-password=<password for local db>
-
-[system]
-uid=1001
-gid=1001
-
-; Set to None to use Sensibo's feels like values
-; Set to au for Australian feels like using BoM formula
-; Set to anything else to use the North American Heat Index and Wind Chill
-country=None
-
+### [mariadb]<br/>
+hostname=localhost<br/>
+database=sensibo<br/>
+username=sensibo<br/>
+password=&lt;password for local db&gt;<br/>
+<br/>
+### [system]
+uid=1001<br/>
+gid=1001<br/>
+<br/>
+; Set to None to use Sensibo's feels like values<br/>
+; Set to au for Australian feels like using BoM formula<br/>
+; Set to anything else to use the North American Heat Index and Wind Chill<br/>
+country=None<br/>
+<br/>
 ### [cost]<br/>
 ; Below is an example cost setting for a medium sized split system inverter. You can go [here](https://www.currentforce.com.au/compare-air-conditioners/) or [here](https://airconwa.com.au/air-conditioning-cost-to-run/)<br/>
 ; to get settings, for or close to your system.<br/>
@@ -67,7 +70,7 @@ offkw=0.012<br/>
 <br/>
 ; Price per kwHr for peak, shoulder and offpeak, set all 3 to the same value if you pay a flat rate for power<br/>
 ; The below example means you would pay 40c per kWhr during peak time, 30c per kWhr during shoulder periods,<br/>
-; and 20c per kWhr during off peak times.
+; and 20c per kWhr during off peak times.<br/>
 peak=0.40<br/>
 shoulder=0.30<br/>
 offpeak=0.20<br/>
