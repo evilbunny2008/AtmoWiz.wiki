@@ -1,4 +1,4 @@
-If you come across a bug or display issue there is a number of things you can try to debug them.
+If you come across a bug or display issue there is a number of things you can try to debug them before reaching out for help.
 
 ### Incorrect date(s) and/or time(s) being displayed
 
@@ -8,7 +8,7 @@ I noticed when installing [Ubuntu Server 23.10](https://ubuntu.com/download/serv
 dpkg-reconfigure tzdata
 ```
 
-On other systems, and older Debian based systems you need to run:
+On other systems, and older Debian based systems you may need to run:
 ```
 tzconfig
 ```
