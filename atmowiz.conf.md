@@ -4,14 +4,15 @@ apikey=&lt;apikey from sensibo.com&gt;<br/>
 <br/>
 ; If you have a plus account you can import more than 1 day of data, this will be processed and imported during<br/>
 ; startup, the more days you choose to import the longer it will take to download and process, and if enough days<br/>
-; are downloaded may exceed the amount of available ram in the system. To speed up start-up of sensibo_daemon.py<br/>
-; set it's suggestted that you set this to 1.<br/>
+; are downloaded may exceed the amount of available ram in the system. To speed up start-up of AtmoWiz's Daemon<br/>
+; set it's suggested that you set this to 1.<br/>
 days=1<br/>
 
+[observations]
 ; -------------------------------------------------------------------------<br/>
-; | For full details about this section hit up the [wiki](https://github.com/evilbunny2008/sensibo-python-sdk/wiki/Sources-of-Weather-Observations) |<br/>
+; | For full details about this section hit up the [wiki](Sources-of-Weather-Observations) |<br/>
 ; -------------------------------------------------------------------------<br/>
-; If you want weather info from https://WeatherAPI.com, you can sign up for free, then simply paste the APIkey below.<br/>
+; If you want weather info from https://WeatherAPI.com, you can sign up for free, then simply paste the API key below.<br/>
 ; Forecasts are based on the longitude and latitude returned from the Sensibo API.<br/>
 weatherapikey=<br/>
 <br/>
@@ -38,11 +39,15 @@ OWMapikey=<br/>
 ; and latitude returned from the Sensibo API. Set to True to enable or False to disable.<br/>
 doOpenMeteo=True<br/>
 <br/>
+[power]<br/>
+; If you have a Cost Current device and wish to log the power being consumed, un-comment and set the port below
+; costCurrentPort=/dev/ttyUSB0<br/>
+<br/>
 ### [mariadb]<br/>
 ; Set the below to match the details you used to setup the database<br/>
 hostname=localhost<br/>
-database=sensibo<br/>
-username=sensibo<br/>
+database=atmowiz<br/>
+username=atmowiz<br/>
 password=&lt;password for local db&gt;<br/>
 <br/>
 ### [system]
