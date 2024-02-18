@@ -7,8 +7,8 @@ apikey=&lt;apikey from sensibo.com&gt;<br/>
 ; are downloaded may exceed the amount of available ram in the system. To speed up start-up of AtmoWiz's Daemon<br/>
 ; set it's suggested that you set this to 1.<br/>
 days=1<br/>
-
-[observations]
+<br/>
+### [observations]<br/>
 ; -------------------------------------------------------------------------<br/>
 ; | For full details about this section hit up the [wiki](Sources-of-Weather-Observations) |<br/>
 ; -------------------------------------------------------------------------<br/>
