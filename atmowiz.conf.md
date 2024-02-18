@@ -12,7 +12,7 @@ days=1<br/>
 ; -------------------------------------------------------------------------<br/>
 ; | For full details about this section hit up the [wiki](Sources-of-Weather-Observations) |<br/>
 ; -------------------------------------------------------------------------<br/>
-; If you want weather info from https://WeatherAPI.com, you can sign up for free, then simply paste the API key below.<br/>
+; If you want weather info from [WeatherAPI.com](https://WeatherAPI.com), you can sign up for free, then simply paste the API key below.<br/>
 ; Forecasts are based on the longitude and latitude returned from the Sensibo API.<br/>
 weatherapikey=<br/>
 <br/>
@@ -28,14 +28,14 @@ urad_hash=<br/>
 ; scroll to the bottom of the page and copy and paste the JSON URL below:<br/>
 bomURL=<br/>
 <br/>
-; MetService.com observations, eg Christ Church is written as christchurch<br/>
+; [MetService.com](https://www.MetService.com) observations, eg Christ Church is written as christchurch<br/>
 metLocation=<br/>
 <br/>
-; OpenWeatherMap.org observation API key. Forecast will be generated based on the longitude and latitude<br/>
+; [OpenWeatherMap.org](https://www.OpenWeatherMap.org) observation API key. Forecast will be generated based on the longitude and latitude<br/>
 ; returned from the Sensibo API<br/>
 OWMapikey=<br/>
 <br/>
-; Open-Meteo.org provides free observations without needing to sign up. Forecasts are based on the longitude<br/>
+; [Open-Meteo.org](https://www.Open-Meteo.org) provides free observations without needing to sign up. Forecasts are based on the longitude<br/>
 ; and latitude returned from the Sensibo API. Set to True to enable or False to disable.<br/>
 doOpenMeteo=True<br/>
 <br/>
