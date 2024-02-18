@@ -3,10 +3,9 @@ To uninstall and clean things up you can do the following:
 ### Remove sensibo_daemon and associated files
 
 ```
-sudo systemctl stop sensibo_daemon
-sudo rm -f /etc/sensibo.conf /etc/systemd/system/sensibo_daemon.service schema.sql \
-           /usr/bin/sensibo_daemon.py
-sudo rm -rf /var/www/html/sensibo
+sudo systemctl stop atmowiz.service
+sudo rm -f /etc/atmowiz.conf /etc/systemd/system/atmowiz.service schema.sql /usr/bin/atmowiz.py
+sudo rm -rf /var/www/html/atmowiz
 sudo systemctl daemon-reload
 ```
 
@@ -32,7 +31,7 @@ sudo dpkg --purge php-common php8.2-cgi php8.2-cli php8.2-common php8.2-mysql ph
 ### Remove the user account
 
 ```
-sudo userdel -r sensibo
+sudo userdel -r atmowiz
 ```
 
 ### Your system should be clean now
