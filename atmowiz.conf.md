@@ -39,7 +39,7 @@ OWMapikey=<br/>
 ; and latitude returned from the Sensibo API. Set to True to enable or False to disable.<br/>
 doOpenMeteo=True<br/>
 <br/>
-[power]<br/>
+### [power]<br/>
 ; If you have a Cost Current device and wish to log the power being consumed, un-comment and set the port below
 ; costCurrentPort=/dev/ttyUSB0<br/>
 <br/>
