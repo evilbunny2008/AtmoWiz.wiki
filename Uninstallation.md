@@ -1,6 +1,6 @@
 To uninstall and clean things up you can do the following:
 
-### Remove sensibo_daemon and associated files
+### Remove the AtmoWiz Daemon and associated files
 
 ```
 sudo systemctl stop atmowiz.service
