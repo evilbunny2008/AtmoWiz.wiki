@@ -4,7 +4,7 @@ You need to guard your API keys with your life, as all info and interactions wit
 
 Type a name in the box at the bottom of the page, this can be anything you like, and you should issue a new key for each purpose, that way if a key is leaked you know which one to revoke. Then hit the "ADD API KEY" button. The screen will then refresh with the new API key, make note of the key, as this will be needed later during installation.
 
-![Step 2](https://raw.githubusercontent.com/evilbunny2008/sensibo-python-sdk/master/screenshots/step2.png)
+![Step 2](https://raw.githubusercontent.com/evilbunny2008/AtmoWiz/master/screenshots/step2.png)
 
 ### From here
 
