@@ -40,7 +40,7 @@ OWMapikey=<br/>
 doOpenMeteo=True<br/>
 <br/>
 ### [power]<br/>
-; If you have a Cost Current device and wish to log the power being consumed, un-comment and set the port below
+; If you have a Cost Current device and wish to log the power being consumed, un-comment and set the port below<br/>
 ; costCurrentPort=/dev/ttyUSB0<br/>
 <br/>
 ### [mariadb]<br/>
