@@ -6,7 +6,10 @@
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/888e49d4-90ed-4aa7-8c53-d3bf7827d0f9" height="50px"> Click the question mark icon to jump to this help page<br/><br/>
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/a7050921-2d58-4990-a249-bf6346784c06" height="50px"> Click this icon to bring up the time based settings screen.<br/><br/>
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/a7050921-2d58-4990-a249-bf6346784c06" height="50px"> Click this icon to bring up the timers screen.<br/><br/>
 
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/9551b4a5-84b4-4ca2-87d5-15f7ccf079f9" height="50px"> Click this icon to bring up the climate settings screen.<br/><br/>
+
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/174472ce-8ceb-4805-a784-40f7ff33f288" height="50px"> Click this icon to bring up the time based settings screen.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/c0d06218-26a3-4d50-bc68-77afacad9d26" height="50px"> Click this icon to bring up settings for your air-conditioner<br/><br/>
