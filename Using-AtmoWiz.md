@@ -30,12 +30,22 @@ The possibilities are endless. From adjusting humidity levels to optimizing fan 
 
 ### Current Conditions
 
-Under this section you will see the current indoor conditions as reported by your [Sensibo Device](https://www.sensibo.com), this include the time of the last update, the current temperature and the humidity.
+Stay informed with details from your [Sensibo Device](https://www.sensibo.com), such as the time of the last update, providing you with the most recent information at your fingertips. Monitor the current temperature to gauge comfort levels and plan your day accordingly. Plus, keep track of humidity levels to create the perfect indoor atmosphere for work, relaxation, or play.
+
+With our intuitive interface, staying comfortable has never been easier. Whether you're adjusting your air conditioning settings or simply checking the indoor conditions, our platform puts control in your hands.
 
 ### Closest Weather Station
 
-Under this section you will see the current outdoor conditions as reported by online weather sites, although if you run your own weather station it could be from that. This includes the current temperature, humidity, pressure and air quality index.
+Here, you'll find comprehensive details including the current temperature, humidity, pressure, and air quality index. Whether you're planning outdoor activities or simply curious about the weather, our platform provides you with accurate and up-to-date information.
+
+Whether rain or shine, our Outdoor Conditions section ensures you're prepared for whatever nature has in store. With a glance, you'll have the insights you need to make informed decisions and adapt to changing weather conditions.
+
+Experience the convenience of staying connected to the world outside your door with our Outdoor Conditions section. Elevate your awareness and make the most of every day - because when it comes to your surroundings, knowledge is key.
 
 ### Command List
 
-Below current conditions you will find a list of commands sent to the Sensibo, you can click on the day header to get the graphs to jump to that time/date.
+Below the Current Conditions section, you'll discover a detailed log of commands sent to your Sensibo device. This log provides a comprehensive overview of the actions taken to control your indoor climate, ensuring transparency and easy access to past interactions.
+
+Navigate effortlessly through the log by clicking on the day header to jump directly to specific times and dates. This intuitive feature allows for quick retrieval of historical data, empowering you to review past commands and track changes in your indoor environment over time.
+
+Whether you're troubleshooting, optimising settings, or simply curious about past interactions, our command log puts the power in your hands. Stay informed and in control with a clear record of every command sent to your Sensibo device.
