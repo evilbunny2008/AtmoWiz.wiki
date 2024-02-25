@@ -22,7 +22,7 @@ Experience the convenience and comfort of intelligent climate settings. Take con
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/9551b4a5-84b4-4ca2-87d5-15f7ccf079f9" height="50px"> Our Climate Settings screen empowers you to take charge based on real-time conditions. Imagine effortlessly programming your air conditioning to activate when the summer heat peaks, ensuring your room stays cool at a comfortable 26°C when the "feels like" temperature soars to 30°C. And in the chill of winter, set your heating mode to kick in, maintaining a cozy 21°C when the temperature dips to 18°C.<br/><br/>
 
-The possibilities are endless. From adjusting humidity levels to optimizing fan speeds, there's no limit to the creative configurations you can create. Our Climate Settings feature adapts to your lifestyle, preferences, and the ever-changing environment around you.<br/><br/>
+The possibilities are endless. From adjusting humidity levels to optimising fan speeds, there's no limit to the creative configurations you can create. Our Climate Settings feature adapts to your lifestyle, preferences, and the ever-changing environment around you.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/174472ce-8ceb-4805-a784-40f7ff33f288" height="50px"> Similar to the Climate Settings screen, but focused on time intervals, this feature lets you set actions based on specific days of the week and hours of the day. Whether it's setting your heating to come on before you arrive home from work or cooling things down over night, the possibilities are endless.<br/><br/>
 
