@@ -1,3 +1,13 @@
+### Why bother with AtmoWiz...
+
+Are you tired of constantly adjusting your thermostat to find the perfect temperature? Say goodbye to discomfort with our innovative climate settings feature. Designed to provide you with ultimate comfort and energy efficiency, our climate settings adapt to your preferences and lifestyle.
+
+Whether you're at home, at work, or on the go, our smart climate control system learns from your behavior and automatically adjusts the temperature to suit your needs. With intuitive scheduling and personalised settings, you can create the ideal climate environment for every moment of your day.
+
+But our climate settings go beyond just temperature control. By optimising heating and cooling cycles based on real-time data and environmental factors, we help you reduce energy consumption and lower utility bills without sacrificing comfort.
+
+Experience the convenience and comfort of intelligent climate settings. Take control of your environment and embrace a new level of comfort and sustainability today.
+
 ### Icons
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/ae8c52e9-2a47-430b-9dea-50ca926cdd69" height="50px"><img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/766d97f1-cc68-4729-b29a-a73dd4b265cc" height="50px"> Click the on/off button to turn your air-conditioner on or off, the current icon displayed should match the current state of your air-conditioner.<br/><br/>
