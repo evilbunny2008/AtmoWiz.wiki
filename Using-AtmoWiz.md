@@ -20,11 +20,13 @@ Experience the convenience and comfort of intelligent climate settings. Take con
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/a7050921-2d58-4990-a249-bf6346784c06" height="50px"> Click this icon to bring up the timers screen. This screen lets you set simple on/off timers, if for example you are going away for 20 minutes you could set a timer to turn the aircon on in 15 minutes time.<br/><br/>
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/9551b4a5-84b4-4ca2-87d5-15f7ccf079f9" height="50px"> Click this icon to bring up the climate settings screen. This screen lets you set actions based on the current conditions. For example you could set a climate setting to turn the aircon on in summer to cool the room to 26C if the feels like temperature hits 30C. Like wise you could set a setting to for heat mode to 21C in winter if the temperature hits 18C. There is no limit on the number of climate settings you can set, so you can get quite creative for these.<br/><br/>
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/9551b4a5-84b4-4ca2-87d5-15f7ccf079f9" height="50px"> Our Climate Settings screen empowers you to take charge based on real-time conditions. Imagine effortlessly programming your air conditioning to activate when the summer heat peaks, ensuring your room stays cool at a comfortable 26°C when the "feels like" temperature soars to 30°C. And in the chill of winter, set your heating mode to kick in, maintaining a cozy 21°C when the temperature dips to 18°C.<br/><br/>
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/174472ce-8ceb-4805-a784-40f7ff33f288" height="50px"> Click this icon to bring up the time based settings screen. Similar to the climate settings screen except all settings are based around days of the week and hours of the day.<br/><br/>
+The possibilities are endless. From adjusting humidity levels to optimizing fan speeds, there's no limit to the creative configurations you can create. Our Climate Settings feature adapts to your lifestyle, preferences, and the ever-changing environment around you.<br/><br/>
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/c0d06218-26a3-4d50-bc68-77afacad9d26" height="50px"> Click this icon to bring up settings for your air-conditioner<br/><br/>
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/174472ce-8ceb-4805-a784-40f7ff33f288" height="50px"> Similar to the Climate Settings screen, but focused on time intervals, this feature lets you set actions based on specific days of the week and hours of the day. Whether it's setting your heating to come on before you arrive home from work or cooling things down over night, the possibilities are endless.<br/><br/>
+
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/c0d06218-26a3-4d50-bc68-77afacad9d26" height="50px"> Our Air Conditioner Settings screen empowers you to take charge of your comfort with ease. From adjusting temperature and fan speed to and modes, you have full control over your air conditioning system's operation.<br/><br/>
 
 ### Current Conditions
 
