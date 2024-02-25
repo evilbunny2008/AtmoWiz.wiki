@@ -1,3 +1,5 @@
+### Icons
+
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/ae8c52e9-2a47-430b-9dea-50ca926cdd69" height="50px"><img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/766d97f1-cc68-4729-b29a-a73dd4b265cc" height="50px"> Click the on/off button to turn your air-conditioner on or off, the current icon displayed should match the current state of your air-conditioner.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/351ac049-af83-4d9a-9572-45cf53b14da8" height="50px"> Click this icon to get the graphs to jump to the current date/time<br/><br/>
@@ -13,3 +15,15 @@
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/174472ce-8ceb-4805-a784-40f7ff33f288" height="50px"> Click this icon to bring up the time based settings screen.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/c0d06218-26a3-4d50-bc68-77afacad9d26" height="50px"> Click this icon to bring up settings for your air-conditioner<br/><br/>
+
+### Current Conditions
+
+Under this section you will see the current indoor conditions as reported by your [Sensibo Device](https://www.sensibo.com), this include the time of the last update, the current temperature and the humidity.
+
+### Closest Weather Station
+
+Under this section you will see the current outdoor conditions as reported by online weather sites, although if you run your own weather station it could be from that. This includes the current temperature, humidity, pressure and air quality index.
+
+### Command List
+
+Below current conditions you will find a list of commands sent to the Sensibo, you can click on the day header to get the graphs to jump to that time/date.
