@@ -18,7 +18,7 @@ Experience the convenience and comfort of intelligent climate settings. Take con
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/888e49d4-90ed-4aa7-8c53-d3bf7827d0f9" height="50px"> Click the question mark icon to jump to this help page<br/><br/>
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/a7050921-2d58-4990-a249-bf6346784c06" height="50px"> Click this icon to bring up the timers screen. This screen lets you set simple on/off timers, if for example you are going away for 20 minutes you could set a timer to turn the aircon on in 15 minutes time.<br/><br/>
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/a7050921-2d58-4990-a249-bf6346784c06" height="50px"> Our Timers screen empowers you to schedule actions with ease. Whether you're stepping out for a quick errand or planning an extended absence, our intuitive interface allows you to set timers to activate or deactivate your air conditioning system at predefined intervals, saving you money when you're not there to enjoy your living space.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/9551b4a5-84b4-4ca2-87d5-15f7ccf079f9" height="50px"> Our Climate Settings screen empowers you to take charge based on real-time conditions. Imagine effortlessly programming your air conditioning to activate when the summer heat peaks, ensuring your room stays cool at a comfortable 26°C when the "feels like" temperature soars to 30°C. And in the chill of winter, set your heating mode to kick in, maintaining a cozy 21°C when the temperature dips to 18°C.<br/><br/>
 
