@@ -10,7 +10,7 @@ Experience the convenience and comfort of intelligent climate settings. Take con
 
 ### Icons
 
-<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/ae8c52e9-2a47-430b-9dea-50ca926cdd69" height="50px"><img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/766d97f1-cc68-4729-b29a-a73dd4b265cc" height="50px"> Click the on/off button to turn your air-conditioner on or off, the current icon displayed should match the current state of your air-conditioner.<br/><br/>
+<img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/ae8c52e9-2a47-430b-9dea-50ca926cdd69" height="50px"><img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/766d97f1-cc68-4729-b29a-a73dd4b265cc" height="50px"> Introducing the power at your fingertips with our intuitive on/off button. Designed for simplicity and convenience, our on/off button puts you in control of your devices with just a press of a button. The icon reflects the state the aircon is currently in.<br/><br/>
 
 <img src="https://github.com/evilbunny2008/AtmoWiz/assets/34211365/351ac049-af83-4d9a-9572-45cf53b14da8" height="50px"> Click this icon to get the graphs to jump to the current date/time<br/><br/>
 
