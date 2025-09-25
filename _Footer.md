@@ -1,1 +1,1 @@
-### [&copy; 2024 by evilbunny](https://atmowiz.com)
+### [&copy; 2024-2025 by evilbunny](https://atmowiz.com)
